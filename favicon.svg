@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect x="64" y="64" width="896" height="896" rx="190" fill="url(#bg)"/>
+  <!-- Raster wie Millimeterpapier -->
+  <g stroke="#ffffff" stroke-opacity="0.08" stroke-width="6">
+    <path d="M64 320H960M64 512H960M64 704H960M320 64V960M512 64V960M704 64V960"/>
+  </g>
+  <!-- I-Profil (Querschnitt) -->
+  <path fill="#ffffff" d="M292 214H732V292H556V620H732V698H292V620H468V292H292Z"/>
+  <!-- Masslinie mit Schrägstrichen -->
+  <g stroke="#fbbf24" stroke-width="22" stroke-linecap="round">
+    <path d="M292 800H732"/>
+    <path d="M292 752V848M732 752V848"/>
+    <path d="M268 824L316 776M708 824L756 776"/>
+  </g>
+</svg>
